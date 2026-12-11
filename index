@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="An educational Ethnic Studies project exploring racial inequality in education, employment, and wealth in the United States.">
+  <title>Racial Inequality in America | Understanding the Systems. Creating Change.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#home" aria-label="Racial Inequality in America home">
+        <span class="brand-mark">RI</span><span>Racial Inequality<br><small>in America</small></span>
+      </a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#overview">Overview</a>
+        <a href="#education">Education</a>
+        <a href="#employment">Employment</a>
+        <a href="#wealth">Wealth</a>
+        <a href="#systems">Systems & History</a>
+        <a href="#action">Take Action</a>
+        <a href="#sources">Sources</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <p class="eyebrow">ETHNIC STUDIES • EDUCATIONAL PROJECT</p>
+        <h1>Racial inequality<br><em>in America.</em></h1>
+        <p class="hero-lede">Education. Employment. Wealth. Explore how history and institutions shape opportunity—and what meaningful change can look like.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#overview">Explore the project <span aria-hidden="true">→</span></a>
+          <a class="text-link light-link" href="#action">Go from awareness to action</a>
+        </div>
+        <div class="hero-note"><span class="dot"></span> A research-based educational resource</div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-card card-top"><span>01</span><b>Education</b><small>Access & resources</small></div>
+        <div class="hero-card card-mid"><span>02</span><b>Employment</b><small>Hiring & opportunity</small></div>
+        <div class="hero-card card-bottom"><span>03</span><b>Wealth</b><small>Assets & generations</small></div>
+        <div class="hero-center">Opportunity<br><strong>is connected.</strong></div>
+      </div>
+      <div class="hero-bottom"><span>UNDERSTAND THE PATTERNS</span><span>QUESTION THE SYSTEMS</span><span>SUPPORT EQUITABLE CHANGE</span></div>
+    </section>
+
+    <section class="intro section" id="overview">
+      <div class="section-kicker">01 / THE BIG PICTURE</div>
+      <div class="intro-grid">
+        <div><h2>Opportunity is connected.<br><em>Inequality is, too.</em></h2></div>
+        <div class="intro-copy">
+          <p>Racial inequality continues to influence access to education, employment, housing, and economic resources in the United States. These areas are closely connected: educational opportunities can shape employment, employment affects income, and wealth can provide security and opportunities for the next generation.</p>
+          <p>This project looks beyond individual prejudice to examine how historical discrimination, institutional policies, and unequal access to resources shape life outcomes. Its purpose is to make research accessible and encourage visitors to think about what can change.</p>
+        </div>
+      </div>
+      <div class="connection-row">
+        <article class="connection"><span class="number">01</span><h3>Education</h3><p>Resources, school conditions, and preparation influence future choices.</p></article>
+        <div class="connector" aria-hidden="true">→</div>
+        <article class="connection"><span class="number">02</span><h3>Employment</h3><p>Hiring, wages, and advancement affect financial security.</p></article>
+        <div class="connector" aria-hidden="true">→</div>
+        <article class="connection"><span class="number">03</span><h3>Wealth</h3><p>Assets and financial support can shape opportunities across generations.</p></article>
+      </div>
+      <p class="small-note">These relationships are not a fixed path for every person. They illustrate how unequal conditions in one area can influence opportunities in another.</p>
+    </section>
+
+    <section class="feature-section education-section" id="education">
+      <div class="section section-grid">
+        <div class="section-kicker">02 / EDUCATION</div>
+        <div class="feature-content">
+          <p class="eyebrow dark-eyebrow">THE STARTING LINE IS NOT ALWAYS THE SAME</p>
+          <h2>Education should open doors.<br><em>But access is unequal.</em></h2>
+          <p class="lead">Schools do not all have the same resources. Differences in funding, experienced teachers, advanced courses, technology, counseling, and academic support can shape students' opportunities long before they enter the workforce.</p>
+          <div class="quote-panel">
+            <span class="quote-mark">“</span>
+            <p>Merolla and Jackson argue that structural racism provides an important framework for understanding the academic achievement gap.</p>
+            <small>— Merolla & Jackson, <i>Sociology Compass</i> (2019)</small>
+          </div>
+          <div class="two-col">
+            <div><h3>What unequal access can mean</h3><ul class="check-list"><li>Fewer advanced or college-preparatory classes</li><li>Less access to tutoring and counseling</li><li>Limited technology and learning materials</li><li>Fewer extracurricular opportunities</li></ul></div>
+            <div><h3>What can help</h3><ul class="check-list"><li>Equitable school funding and resource allocation</li><li>Access to qualified, experienced teachers</li><li>Affordable learning materials and technology</li><li>Academic support based on students' needs</li></ul></div>
+          </div>
+          <p class="source-inline">Research: <a href="https://doi.org/10.1111/soc4.12696" target="_blank" rel="noopener">Merolla & Jackson (2019), Structural Racism as the Fundamental Cause of the Academic Achievement Gap</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature-section employment-section" id="employment">
+      <div class="section section-grid">
+        <div class="section-kicker">03 / EMPLOYMENT</div>
+        <div class="feature-content">
+          <p class="eyebrow dark-eyebrow">QUALIFICATIONS SHOULD MATTER</p>
+          <h2>Discrimination can begin<br><em>before the interview.</em></h2>
+          <p class="lead">Hiring is often described as a process based on qualifications and experience. Research has shown, however, that racial bias can influence whether an applicant receives a chance to interview—even when resumes are otherwise comparable.</p>
+          <div class="research-highlight">
+            <div class="big-stat">50<span>%</span></div>
+            <div><h3>More interview callbacks</h3><p>In a 2004 field experiment, resumes with White-sounding names received about 50% more callbacks than comparable resumes with African American-sounding names.</p><small>Bertrand & Mullainathan, American Economic Review (2004)</small></div>
+          </div>
+          <p>This study is evidence of discrimination in the hiring process in the settings examined. It should not be interpreted as a measure of every employer or every current hiring process.</p>
+          <div class="two-col">
+            <div><h3>Where inequality can appear</h3><ul class="check-list"><li>Resume screening and interview selection</li><li>Pay and access to promotion</li><li>Professional development opportunities</li><li>Workplace treatment and retention</li></ul></div>
+            <div><h3>What can help</h3><ul class="check-list"><li>Transparent hiring criteria</li><li>Consistent evaluation procedures</li><li>Regular review of hiring and promotion outcomes</li><li>Clear processes to report discrimination</li></ul></div>
+          </div>
+          <p class="source-inline">Research: <a href="https://www.aeaweb.org/articles?id=10.1257/0002828042002561" target="_blank" rel="noopener">Bertrand & Mullainathan (2004)</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wealth-section" id="wealth">
+      <div class="section">
+        <div class="section-kicker">04 / WEALTH</div>
+        <div class="wealth-heading">
+          <div><p class="eyebrow">INCOME IS NOT THE SAME AS WEALTH</p><h2>What families accumulate<br><em>can shape generations.</em></h2></div>
+          <p class="lead">Income is money received over time. Wealth is the value of accumulated assets—such as savings, property, and investments—minus debts. Wealth can help families pay for education, buy homes, start businesses, handle emergencies, and support children.</p>
+        </div>
+        <div class="data-panel">
+          <div class="data-header"><div><span class="data-label">MEDIAN FAMILY WEALTH</span><h3>U.S. families, by race and ethnicity</h3><p>2022 dollars • Federal Reserve Survey of Consumer Finances</p></div><span class="data-tag">Historical snapshot</span></div>
+          <div class="wealth-bars" role="img" aria-label="Median family wealth in 2022: White families 285,000 dollars; Black families 44,900 dollars; Hispanic families 61,600 dollars.">
+            <div class="bar-row"><div class="bar-label">White</div><div class="bar-track"><div class="bar white-bar" style="width:100%"></div></div><div class="bar-value">$285,000</div></div>
+            <div class="bar-row"><div class="bar-label">Black</div><div class="bar-track"><div class="bar black-bar" style="width:15.75%"></div></div><div class="bar-value">$44,900</div></div>
+            <div class="bar-row"><div class="bar-label">Hispanic</div><div class="bar-track"><div class="bar hispanic-bar" style="width:21.62%"></div></div><div class="bar-value">$61,600</div></div>
+          </div>
+          <p class="chart-caveat">These are median values, not averages. The figures describe the 2022 survey and are not 2026 estimates. Categories and definitions follow the Federal Reserve report.</p>
+          <div class="data-takeaway"><strong>What the comparison shows</strong><p>The typical White family held substantially more wealth than the typical Black or Hispanic family in the 2022 survey. The Federal Reserve notes that these differences reflect persistent gaps in accumulated assets and financial resources.</p></div>
+          <p class="source-inline">Source: <a href="https://www.federalreserve.gov/econres/notes/feds-notes/greater-wealth-greater-uncertainty-changes-in-racial-inequality-in-the-survey-of-consumer-finances-20231018.html" target="_blank" rel="noopener">Aladangady, Chang & Krimmel, Federal Reserve (2023)</a>.</p>
+        </div>
+        <div class="two-col wealth-explain">
+          <div><h3>How wealth gaps can persist</h3><p>Historical barriers to property ownership, lending, and economic opportunity have affected the ability of families to accumulate assets. When families have less wealth to draw on, it can be harder to make a down payment, pay for college, invest in a business, or pass financial support to children.</p></div>
+          <div><h3>What can help</h3><ul class="check-list"><li>Fair housing and lending practices</li><li>Affordable homeownership opportunities</li><li>Access to safe financial services</li><li>Support for small businesses and entrepreneurship</li><li>Policies that reduce barriers to building and preserving assets</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="systems-section" id="systems">
+      <div class="section">
+        <div class="section-kicker">05 / HISTORY, POWER & IDEAS</div>
+        <h2>To understand the present,<br><em>we have to examine the systems.</em></h2>
+        <div class="concept-grid">
+          <article><span class="concept-index">A</span><h3>Structural racism</h3><p>Racial inequality can be reproduced through connected institutions, policies, and practices—not only through individual prejudice.</p></article>
+          <article><span class="concept-index">B</span><h3>Historical inequality</h3><p>Past systems of racial division and exclusion shaped access to labor, education, property, and political power. Their effects can continue after discriminatory laws change.</p></article>
+          <article><span class="concept-index">C</span><h3>Race and power</h3><p>Race is connected to social and historical relationships. Examining who makes decisions and who benefits helps explain unequal outcomes.</p></article>
+          <article><span class="concept-index">D</span><h3>Color-blind thinking</h3><p>Not discussing race does not automatically remove racial inequality. Avoiding the subject can make unequal experiences and outcomes harder to recognize.</p></article>
+        </div>
+        <div class="reading-cards">
+          <div><span class="reading-type">COURSE READING</span><h3>Howard Zinn</h3><p><i>A People's History of the United States</i> explores how racial divisions were historically constructed and connected to power and economic interests.</p></div>
+          <div><span class="reading-type">COURSE READING</span><h3>Jennifer Harvey</h3><p><i>Raising White Kids</i> challenges color-blind approaches and emphasizes the importance of discussing race in a society shaped by racial injustice.</p></div>
+          <div><span class="reading-type">COURSE READING</span><h3>W. Caleb McDaniel</h3><p>His work on John Brown and interracial abolitionism encourages reflection on moral responsibility, leadership, and participation in struggles for racial justice.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="action-section" id="action">
+      <div class="section">
+        <div class="section-kicker">06 / FROM AWARENESS TO ACTION</div>
+        <div class="action-intro"><div><p class="eyebrow">IBRAM X. KENDI'S CHALLENGE</p><h2>Awareness matters.<br><em>Action makes change possible.</em></h2></div><p class="lead">Kendi's definition of antiracism shifts attention from personal identity to ideas, policies, actions, and their outcomes. This project asks visitors to move beyond simply recognizing inequality and consider how they can help challenge it.</p></div>
+        <div class="action-list">
+          <article><span>01</span><div><h3>Support equitable education</h3><p>Learn how school resources are distributed. Attend school board meetings, support student services, and advocate for fair access to qualified teachers, technology, and advanced courses.</p></div></article>
+          <article><span>02</span><div><h3>Encourage fair hiring</h3><p>Support transparent job requirements, consistent interview standards, and regular reviews of hiring and promotion practices. Challenge stereotypes in professional settings.</p></div></article>
+          <article><span>03</span><div><h3>Promote fair housing and lending</h3><p>Learn about housing discrimination and lending barriers. Support fair housing protections and organizations that help people understand their housing rights.</p></div></article>
+          <article><span>04</span><div><h3>Connect with community organizations</h3><p>Find local groups working on education access, economic opportunity, fair housing, and racial justice. Consider volunteering, attending events, or supporting their work.</p></div></article>
+          <article><span>05</span><div><h3>Keep learning and participating</h3><p>Read credible research, listen to communities affected by inequality, take part in public discussions, and evaluate policies by their real-world outcomes.</p></div></article>
+        </div>
+        <div class="closing-statement"><span>THE CENTRAL IDEA</span><p>Antiracism is not only what people say they believe. It is also the choices they make and the policies they support.</p></div>
+      </div>
+    </section>
+
+    <section class="sources-section" id="sources">
+      <div class="section">
+        <div class="section-kicker">07 / RESEARCH & FURTHER READING</div>
+        <h2>Look deeper.<br><em>Check the evidence.</em></h2>
+        <p class="lead sources-lead">The following works informed this educational project. Links are provided where an official publisher, journal, or institutional source is available.</p>
+        <div class="source-list">
+          <article><span class="source-kind">FEDERAL RESERVE RESEARCH</span><h3>Aladangady, Aditya, Andrew C. Chang, and Jacob Krimmel.</h3><p>“Greater Wealth, Greater Uncertainty: Changes in Racial Inequality in the Survey of Consumer Finances.” <i>FEDS Notes</i>, Board of Governors of the Federal Reserve System, 18 Oct. 2023.</p><a href="https://www.federalreserve.gov/econres/notes/feds-notes/greater-wealth-greater-uncertainty-changes-in-racial-inequality-in-the-survey-of-consumer-finances-20231018.html" target="_blank" rel="noopener">Read the Federal Reserve report ↗</a></article>
+          <article><span class="source-kind">PEER-REVIEWED JOURNAL</span><h3>Bertrand, Marianne, and Sendhil Mullainathan.</h3><p>“Are Emily and Greg More Employable Than Lakisha and Jamal? A Field Experiment on Labor Market Discrimination.” <i>American Economic Review</i>, vol. 94, no. 4, 2004, pp. 991–1013.</p><a href="https://www.aeaweb.org/articles?id=10.1257/0002828042002561" target="_blank" rel="noopener">Read article information at the American Economic Association ↗</a></article>
+          <article><span class="source-kind">PEER-REVIEWED JOURNAL</span><h3>Merolla, David M., and Omari Jackson.</h3><p>“Structural Racism as the Fundamental Cause of the Academic Achievement Gap.” <i>Sociology Compass</i>, vol. 13, no. 6, 2019, e12696.</p><a href="https://doi.org/10.1111/soc4.12696" target="_blank" rel="noopener">Read article information ↗</a></article>
+          <article><span class="source-kind">COURSE READING / BOOK</span><h3>Harvey, Jennifer.</h3><p><i>Raising White Kids: Bringing Up Children in a Racially Unjust America.</i> Abingdon Press, 2018.</p></article>
+          <article><span class="source-kind">COURSE READING / BOOK</span><h3>Kendi, Ibram X.</h3><p><i>How to Be an Antiracist.</i> One World, 2019.</p></article>
+          <article><span class="source-kind">PEER-REVIEWED JOURNAL</span><h3>McDaniel, W. Caleb.</h3><p>“His Brothers' Keeper: John Brown, Moral Stewardship and Interracial Abolitionism.” <i>Slavery & Abolition</i>, vol. 32, no. 1, 2011, pp. 27–52.</p></article>
+          <article><span class="source-kind">COURSE READING / BOOK</span><h3>Zinn, Howard.</h3><p><i>A People's History of the United States.</i> Harper Perennial Modern Classics, 2003.</p></article>
+        </div>
+        <div class="method-note"><strong>Research note</strong><p>The wealth figures shown on this site are from the Federal Reserve's 2022 Survey of Consumer Finances, reported in 2023. They are presented as a dated research snapshot, not as current 2026 estimates. Research findings should be read in the context of each study's methods, sample, and time period.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main"><a class="brand footer-brand" href="#home"><span class="brand-mark">RI</span><span>Racial Inequality<br><small>in America</small></span></a><p>An Ethnic Studies educational intervention project examining structural inequality and antiracist action in the United States.</p><a href="#home" class="back-top">Back to top ↑</a></div>
+    <div class="footer-bottom"><span>Educational project • December 2026</span><span>Research links provided for learning and further reading.</span></div>
+  </footer>
+  <script src="assets/script.js"></script>
+</body>
+</html>
